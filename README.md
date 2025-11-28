@@ -94,3 +94,6 @@ Add screenshots of:
 - A search for a different city.
 - The Postman response.
 
+  ## Vercel
+  https://vercel.com/jingyuhe02s-projects/101317215-comp3123-labtest2/5uHgApPVtX8ncq9kiNudjZo1H8P3
+
